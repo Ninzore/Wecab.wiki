@@ -1,6 +1,14 @@
 * [首页](https://github.com/Ninzore/Wecab/wiki)
 * [部署](https://github.com/Ninzore/Wecab/wiki/Initialise)
-* 功能列表
+* 平时工作
   * [微博](https://github.com/Ninzore/Wecab/wiki/%E5%BE%AE%E5%8D%9A)
   * [B站](https://github.com/Ninzore/Wecab/wiki/B%E7%AB%99%E5%8A%A8%E6%80%81)
   * [Twitter](https://github.com/Ninzore/Wecab/wiki/Twitter)
+  * [Pixiv](https://github.com/Ninzore/Wecab/wiki/Pixiv)
+* 爱学习
+  * [学说话](https://github.com/Ninzore/Wecab/wiki/%E6%95%99%E8%AF%B4%E8%AF%9D)
+  * [学复读](https://github.com/Ninzore/Wecab/wiki/%E6%95%99%E5%A4%8D%E8%AF%BB)
+* 不知何时就会了
+  * [扔骰子](https://github.com/Ninzore/Wecab/wiki/%E9%AA%B0%E5%AD%90)
+  * [翻译](https://github.com/Ninzore/Wecab/wiki/%E7%BF%BB%E8%AF%91)  
+* [附送简单直接的小游戏](https://github.com/Ninzore/Wecab/wiki/%E7%AE%80%E5%8D%95%E7%9B%B4%E6%8E%A5Pokemon)
