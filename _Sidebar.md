@@ -8,6 +8,7 @@
 * 爱学习
   * [学说话](https://github.com/Ninzore/Wecab/wiki/%E6%95%99%E8%AF%B4%E8%AF%9D)
   * [学复读](https://github.com/Ninzore/Wecab/wiki/%E6%95%99%E5%A4%8D%E8%AF%BB)
+  * [学等式](https://github.com/Ninzore/Wecab/wiki/%E7%AD%89%E5%BC%8F)
 * 不知何时就会了
   * [扔骰子](https://github.com/Ninzore/Wecab/wiki/%E9%AA%B0%E5%AD%90)
   * [翻译](https://github.com/Ninzore/Wecab/wiki/%E7%BF%BB%E8%AF%91)  
