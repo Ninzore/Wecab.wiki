@@ -23,14 +23,20 @@
 
 4. 教复读  
 5. 教复读  
-6. Pixiv看图  
-7. 翻译  
-8. 骰子 
-9. 简单直接宝可梦  
-10. Twitter截图(准备移除)  
-11. Twitter烤制(准备移除)  
+6. 建立等式  
+7. Pixiv看图  
+8. 翻译  
+9. 骰子 
+10. 简单直接宝可梦  
 
 ### 前世
 项目最初是为[CQ-picfinder-robot](https://github.com/Tsuk1ko/CQ-picfinder-robot)做的小插件，经过无数次魔改，变得比本体还大，最后成功脱离原项目  
 感谢Tsuk1ko的工作  
 
+### 感谢
+感谢酷Q (R.I.P.)
+感谢 [go-cqhttp](https://github.com/Mrs4s/go-cqhttp)  
+以及 [Mirai](https://github.com/mamoe/mirai)
+给我们带来这么好的平台
+  
+  
