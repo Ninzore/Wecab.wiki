@@ -5,8 +5,12 @@
 通信方式为websocket，使用了[Node-CQ-websocket](https://github.com/momocow/node-cq-websocket)，在CQ-HTTP中必须设置`use-ws : true`
 
 ### Linux和Docker
-Linux主机建议使用[Docker版CQ](https://cqp.cc/t/34558)或由[CQ-HTTP提供的Docker镜像](https://cqhttp.cc/docs/4.15/#/Docker)  
-启动参数设置 `-p 6700:6700 -e CQHTTP_USE_WS=true` (端口6700映射，使用websocket)
+~~Linux主机建议使用[Docker版CQ](https://cqp.cc/t/34558)或由[CQ-HTTP提供的Docker镜像](https://cqhttp.cc/docs/4.15/#/Docker)  
+启动参数设置 `-p 6700:6700 -e CQHTTP_USE_WS=true` (端口6700映射，使用websocket)~~   
+**R.I.P.** CQ
+
+### go-cqhttp
+设置中确认ws_config栏，ws已打开，端口和bot设置一致  
 
 ### NodeJS
 Bot的NodeJS浓度为100%，部署前把把[Node](https://nodejs.org/)装好  
