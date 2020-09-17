@@ -12,4 +12,5 @@
 * 不知何时就会了
   * [扔骰子](https://github.com/Ninzore/Wecab/wiki/%E9%AA%B0%E5%AD%90)
   * [翻译](https://github.com/Ninzore/Wecab/wiki/%E7%BF%BB%E8%AF%91)  
+  * [我有一个朋友](https://github.com/Ninzore/Wecab/wiki/%E6%88%91%E6%9C%89%E4%B8%80%E4%B8%AA%E6%9C%8B%E5%8F%8B)
 * [附送简单直接的小游戏](https://github.com/Ninzore/Wecab/wiki/%E7%AE%80%E5%8D%95%E7%9B%B4%E6%8E%A5Pokemon)
