@@ -29,7 +29,8 @@
 5. Pixiv看图  
 6. 翻译  
 7. 骰子 
-8. 简单直接宝可梦  
+8. 我有一个朋友
+9. 简单直接宝可梦  
 
 ### 前世
 项目最初是为[CQ-picfinder-robot](https://github.com/Tsuk1ko/CQ-picfinder-robot)做的小插件，经过无数次魔改，变得比本体还大，最后成功脱离原项目  
