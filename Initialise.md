@@ -2,7 +2,7 @@
 
 ### 
 项目基于CQHTTP，使用前请确保后端兼容CQHTTP  
-通信方式为websocket，使用了[Node-CQ-websocket](https://github.com/momocow/node-cq-websocket)，在CQ-HTTP中必须设置`ws : true`
+通信方式为websocket，使用了[Node-CQ-websocket](https://github.com/momocow/node-cq-websocket)，在CQ-HTTP中必须设置`websockets : true`(不同后端可能名字不一样)
 
 ### NodeJS
 Bot的NodeJS浓度为100%，部署前把把[Node](https://nodejs.org/)装好  
