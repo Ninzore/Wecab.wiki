@@ -27,6 +27,7 @@ Bot的数据存储方式为[MongoDB](https://www.mongodb.com/try/download/commun
 
 
 ## Bot部署流程
+推荐nodejs版本在v12和v14之间
 ```bash
 git clone https://github.com/Ninzore/Wecab.git
 cd Wecab
