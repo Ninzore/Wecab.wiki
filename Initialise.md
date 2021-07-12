@@ -39,5 +39,5 @@ npm i pm2 -g
 2. 进入Wecab目录
 3. 复制一份config.default.json并且改名为config.json，建议把admin填上要不然没有一些提示
 4. npm i
-5. npm run pm2start
-6. pm2stop暂停，pm2restart重启，pm2log查看日志
+5. npm run start
+6. stop暂停，restart重启，log查看日志
